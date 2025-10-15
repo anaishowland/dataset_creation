@@ -1,0 +1,12 @@
+# Core dependencies
+pandas>=2.0.0
+python-dotenv>=1.0.0
+
+# LLM Provider SDKs (install based on which providers you'll use)
+openai>=1.30.0              # For GPT models
+anthropic>=0.18.0           # For Claude models
+google-generativeai>=0.3.0  # For Gemini models
+
+# Optional but recommended
+tqdm>=4.65.0                # Progress bars (if you add progress tracking)
+
